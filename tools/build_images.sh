@@ -25,6 +25,7 @@ jpg "$STEAM/library_hero_3840x1240.png"        "$OUT/hero_bg.jpg"            "sc
 jpg "$STEAM/store_header_920x430.png"          "$OUT/offering_capsule.jpg"   ""              3
 jpg "$STEAM/store_vertical_748x896.png"        "$OUT/offering_vertical.jpg"  ""              3
 jpg "$STEAM/optional_page_background_1438x810.jpg" "$OUT/page_bg.jpg"        ""              4
+jpg "D:/Crush the Core/output/capsule_final_20261121_v003/store/capsule_header_920x430.png" "$OUT/crush_capsule.jpg" "" 3
 
 for s in 1_early_day 2_night_wave 3_night_boss 4_late_day 5_late_night; do
   jpg "$SHOTS/$s.png" "$OUT/shot_$s.jpg" "scale=1280:-2" 4
